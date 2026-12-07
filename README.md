@@ -72,12 +72,14 @@ Max Acevedo:
 - Found and collected raw datasets
 - Labeling and cleaning of raw dataset
 - Created Streamlit app demo
+  
 Charlize Corriette:
 - Helped find raw datasets
 - Helped with labeling dataset
 - Developed and conducted experiments on the model
 - Developed visualizations and measured the model
 - Created slideshow
+
 La'Shawn Louder
 - Helped with labeling dataset
 - Helped in creation of project progress presentation
