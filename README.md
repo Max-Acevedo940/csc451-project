@@ -152,7 +152,7 @@ Do not close the terminal window while using the app.
 Press Ctrl+C in the terminal.
 
 ---
-### Team Contributions
+## Team Contributions
 Max Acevedo:
 - Wrote the project proposal
 - Created GitHub Repo and added main content
