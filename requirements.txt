@@ -7,3 +7,11 @@ scikit-learn
 matplotlib
 pillow
 jupyter
+DummyClassifier
+accuracy_score
+train_test_split
+learning_curve
+TfidfVectorizer
+StandardScaler
+MLPClassifier
+Pipeline
