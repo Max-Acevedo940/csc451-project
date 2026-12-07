@@ -65,6 +65,7 @@ To ensure reproducibility, we fixed the random seed to `42` for the train/val/te
 ### Fresh-Data Results
 To evaluate on fresh, unseen data, we utilized the `predict_all` function on the `test_df` (the 15% holdout that the model *never* saw during training or validation). The metrics listed above represent these fresh-data results. For deployment, the model saves as a `.joblib` pipeline (`best_text.joblib`) alongside the vocabulary metadata (`text_info.json`), allowing for immediate inference on new, incoming social media posts.
 
+---
 ### Team Contributions
 Max Acevedo:
 - Wrote the project proposal
