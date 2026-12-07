@@ -172,7 +172,7 @@ La'Shawn Louder
 - Helped in creation of project progress presentation
 
 ## AI Tool Use
-We used AI for any code errors we came across that we couldn't solve and used it to develop our visualizations.
+We used AI for any code errors we came across that we couldn't solve and used it to develop our visualizations and app.
 
 ---
 *CSC 451: Final Project Fall 2026 — Max Acevedo, Charlize Corriette, La'Shawn Louder*
