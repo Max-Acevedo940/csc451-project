@@ -65,5 +65,22 @@ To ensure reproducibility, we fixed the random seed to `42` for the train/val/te
 ### Fresh-Data Results
 To evaluate on fresh, unseen data, we utilized the `predict_all` function on the `test_df` (the 15% holdout that the model *never* saw during training or validation). The metrics listed above represent these fresh-data results. For deployment, the model saves as a `.joblib` pipeline (`best_text.joblib`) alongside the vocabulary metadata (`text_info.json`), allowing for immediate inference on new, incoming social media posts.
 
+### Team Contributions
+Max Acevedo:
+- Wrote the project proposal
+- Created GitHub Repo and added main content
+- Found and collected raw datasets
+- Labeling and cleaning of raw dataset
+- Created Streamlit app demo
+Charlize Corriette:
+- Helped find raw datasets
+- Helped with labeling dataset
+- Developed and conducted experiments on the model
+- Developed visualizations and measured the model
+- Created slideshow
+La'Shawn Louder
+- Helped with labeling dataset
+- Helped in creation of project progress presentation
+
 ---
 *CSC 451: Final Project Fall 2026 — Max Acevedo, Charlize Corriette, La'Shawn Louder*
