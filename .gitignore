@@ -10,5 +10,8 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 
+# Virtual environment
+.venv/
+
 # app/best.pt is NOT ignored: the app needs it, and ResNet-18 is ~45 MB.
 # GitHub refuses files over 100 MB.
