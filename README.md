@@ -97,6 +97,62 @@ Because the vocabulary was built on only ~700 training texts (1,000 rows minus v
 We trained a multi-class classifier (6 classes) on a dataset where 74% of the data belongs to a single class. A more appropriate approach for this dataset size would have been a binary classification task (Hate Speech vs. Not Hate Speech) or an ordinal regression model that understands the progressive severity of the classes.
 
 ---
+
+## How to train the model
+1. Open the 05 notebook, if using a different dataset edit the sections in Step 2 and Step 3 marked CHANGE
+
+2. Run all Steps sequentially
+
+3. Once done download the "Best_text.joblib" file and put it into the app folder
+
+## How to deploy locally
+Requirements
+- Windows
+- Python 3.10 or later
+- The project files and the saved model: app/best_text.joblib
+
+1. Open a terminal in the project folder
+
+..\csc451-project-main
+
+2. Create a virtual environment
+
+'python -m venv .venv'
+
+3. Activate the virtual environment
+
+PowerShell:
+'.venv\Scripts\Activate.ps1'
+
+Command Prompt:
+'.venv\Scripts\activate.bat'
+
+Git Bash:
+'source .venv/Scripts/activate'
+
+4. Install the app dependencies
+
+'python -m pip install --upgrade pip'
+'python -m pip install -r app\requirements.txt'
+
+5. Start the Streamlit app
+
+'python -m streamlit run app\app_text.py'
+
+6. Open the app
+
+After Streamlit starts, open:
+
+http://localhost:8501
+
+Streamlit will also display the same address in the terminal.
+
+Do not close the terminal window while using the app.
+
+7. Stop the app
+
+Press Ctrl+C in the terminal.
+
 ### Team Contributions
 Max Acevedo:
 - Wrote the project proposal
