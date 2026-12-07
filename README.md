@@ -117,27 +117,27 @@ Requirements
 
 2. Create a virtual environment
 
-'python -m venv .venv'
+`python -m venv .venv`
 
 3. Activate the virtual environment
 
 PowerShell:
-'.venv\Scripts\Activate.ps1'
+`.venv\Scripts\Activate.ps1`
 
 Command Prompt:
-'.venv\Scripts\activate.bat'
+`.venv\Scripts\activate.bat`
 
 Git Bash:
-'source .venv/Scripts/activate'
+`source .venv/Scripts/activate`
 
 4. Install the app dependencies
 
-'python -m pip install --upgrade pip'
-'python -m pip install -r app\requirements.txt'
+`python -m pip install --upgrade pip`
+`python -m pip install -r app\requirements.txt`
 
 5. Start the Streamlit app
 
-'python -m streamlit run app\app_text.py'
+`python -m streamlit run app\app_text.py`
 
 6. Open the app
 
