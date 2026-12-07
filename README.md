@@ -49,6 +49,7 @@ Our model was evaluated on a held-out 15% test set. While the dataset is heavily
 The ROC curve below demonstrates the model's ability to distinguish between the classes across different thresholds. Because the dataset is multi-class, we evaluated the One-vs-Rest ROC curves for each class, as well as the Micro-average (which aggregates all classes). 
 
 ![ROC Curve](text_roc_curve.png)
+
 *Note: The Micro-average AUC is **0.896**, showing strong overall discriminative ability. Classes 0, 1, and 2 perform reasonably well (AUC ~0.58-0.65), while Classes 3 and 4 struggle (AUC ~0.39) due to severe class imbalance and lack of representative training data.*
 
 ### Confusion Matrix & Learning Curves
