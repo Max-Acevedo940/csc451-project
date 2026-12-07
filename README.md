@@ -96,8 +96,6 @@ Because the vocabulary was built on only ~700 training texts (1,000 rows minus v
 **5. Binary/Ordinal Mismatch**
 We trained a multi-class classifier (6 classes) on a dataset where 74% of the data belongs to a single class. A more appropriate approach for this dataset size would have been a binary classification task (Hate Speech vs. Not Hate Speech) or an ordinal regression model that understands the progressive severity of the classes.
 
----
-
 ## How to train the model
 1. Open the 05 notebook, if using a different dataset edit the sections in Step 2 and Step 3 marked CHANGE
 
@@ -153,6 +151,7 @@ Do not close the terminal window while using the app.
 
 Press Ctrl+C in the terminal.
 
+---
 ### Team Contributions
 Max Acevedo:
 - Wrote the project proposal
@@ -171,6 +170,9 @@ Charlize Corriette:
 La'Shawn Louder
 - Helped with labeling dataset
 - Helped in creation of project progress presentation
+
+## AI Tool Use
+We used AI for any code errors we came across that we couldn't solve and used it to develop our visualizations.
 
 ---
 *CSC 451: Final Project Fall 2026 — Max Acevedo, Charlize Corriette, La'Shawn Louder*
